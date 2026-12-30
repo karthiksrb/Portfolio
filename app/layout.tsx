@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata } from "next" ;
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-sans",
-  display: "swap",
+  display: "swap" ,
 } );
 
 const spaceGrotesk = Space_Grotesk({
@@ -23,7 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = 
 {
-  title: "Karthik A | Software Engineer",
+  title: "Karthik A | Software Engineer" ,
   description: "Portfolio of Karthik A, Software Engineer at ThoughtFocus, specializing in backend development, Android POS payment systems, and systems engineering.",
   keywords: [
     "Karthik A",
