@@ -7,7 +7,7 @@ const inter = Inter({
   subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
-});
+} );
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
