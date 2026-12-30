@@ -21,7 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-export const metadata: Metadata = {
+export const metadata: Metadata = 
+{
   title: "Karthik A | Software Engineer",
   description: "Portfolio of Karthik A, Software Engineer at ThoughtFocus, specializing in backend development, Android POS payment systems, and systems engineering.",
   keywords: [
