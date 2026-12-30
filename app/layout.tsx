@@ -58,14 +58,15 @@ export const metadata: Metadata =
     index: true,
     follow: true,
   },
-};
+} ;
+
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return (
+  return  (
     <html lang="en" className={cn(inter.variable, spaceGrotesk.variable, jetbrainsMono.variable, "dark")} style={{ colorScheme: "dark" }}>
       <body className="font-sans antialiased min-h-screen bg-background text-foreground selection:bg-accent/30 selection:text-accent">
         {children}
