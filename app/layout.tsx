@@ -53,7 +53,8 @@ export const metadata: Metadata =
     title: "Karthik A | Software Engineer",
     description: "Software Engineer specializing in backend engineering, Android POS payments, and modern web development.",
   },
-  robots: {
+  robots: 
+  {
     index: true,
     follow: true,
   },
